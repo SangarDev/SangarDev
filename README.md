@@ -1,199 +1,214 @@
-# 👋 Hi, I'm Sangar Khan
+# Hi, I'm Sangar 
 
-🚀 **Python-Focused Backend Developer | Odoo ERP | Business Process Automation**
+**Odoo Technical Team Lead | Odoo Technical Consultant | Python Developer**
 
-I specialize in building scalable backend systems using **Python**, with professional experience in **Odoo ERP development**, workflow automation, business application development, website and portal systems, and structured business logic implementation.
+I build practical business applications and ERP solutions using **Python and Odoo**. My work focuses on custom module development, business workflow automation, ERP customization, and Odoo website and portal development.
 
-My foundation in **Full-Stack Web Development (MERN)** strengthens my understanding of system architecture, API design, database management, and frontend–backend integration, while my professional work focuses on backend engineering, ERP solutions, and business automation.
+Currently, I work at **NerithonX Technologies (Pvt.) Ltd.**, where I combine hands-on development with technical leadership, project coordination, code reviews, and developer mentoring.
 
----
-
-## 🔹 Professional Focus
-
-* Odoo Module Development (Built from Scratch)
-* Python Backend Engineering
-* ERP System Implementation & Customization
-* Business Workflow Automation
-* Website Development
-* Portal Development
-* Theme Development
-* Website Snippet Development
-* PostgreSQL Database Optimization
-* RESTful API Design
-* Security & Access Control
-* Linux-Based Deployment
+My background in full-stack web development also gives me experience with frontend development, APIs, databases, and application architecture.
 
 ---
 
-## 🔹 Professional Experience
+## Professional Focus
 
-### 🏢 Odoo Techno Consultant / Developer
-
-**NerithonX Technologies (Pvt.) Ltd.**
-
-* Develop and implement custom Odoo modules from scratch.
-* Design structured business workflows and approval systems.
-* Automate operational and administrative processes.
-* Develop business applications, portals, dashboards, and website solutions.
-* Create reusable website themes and custom website snippets.
-* Implement role-based security, access controls, and record rules.
-* Optimize PostgreSQL databases in production environments.
-* Generate and customize QWeb reports.
-* Deploy and maintain applications on Linux/Ubuntu servers.
-* Analyze business requirements and translate them into scalable ERP solutions.
+- Odoo Custom Module Development
+- Python Backend Development
+- ERP Implementation & Customization
+- Business Workflow Automation
+- Odoo Website, Theme & Snippet Development
+- Portal and Dashboard Development
+- QWeb Reports and PDF Generation
+- ORM, Models, Views & Access Control
+- REST API Integration
+- PostgreSQL
+- JavaScript and OWL
+- Linux, Git & GitHub
 
 ---
 
-### 🎓 6-Month Full-Stack Web Development Internship
+## Professional Experience
 
-**Abasyn Incubation Center – Abasyn University**
+### Odoo Technical Team Lead
+**NerithonX Technologies (Pvt.) Ltd.** | June 2026 – Present
 
-* Built a complete MERN E-Commerce Application – *EverMart*
-* Developed REST APIs, authentication, and admin panel logic.
-* Implemented frontend using React, Redux Toolkit & Tailwind CSS.
-* Worked with MongoDB, Express.js, and Node.js.
-* Deployed the application and gained production-level exposure.
-* Awarded official Internship Certificate.
+- Lead technical development activities across Odoo projects.
+- Plan technical tasks and coordinate development work.
+- Review code and help maintain development standards.
+- Guide and mentor developers and interns.
+- Contribute to system architecture, module development, and project integration.
+- Work with the team to deliver maintainable Odoo solutions.
 
-This internship marked the beginning of my professional journey and strengthened my problem-solving, software architecture, and full-stack development skills.
+### Odoo Technical Consultant & Python Developer
+**NerithonX Technologies (Pvt.) Ltd.** | June 2025 – Present
 
----
+- Develop and customize Odoo modules using Python and the Odoo ORM.
+- Build business workflows, models, views, and access-control rules.
+- Develop Odoo websites, themes, reusable snippets, and portal features.
+- Create QWeb reports and PDF documents.
+- Customize frontend functionality using JavaScript, OWL, HTML, and SCSS.
+- Analyze business requirements and implement practical ERP solutions.
+- Debug, test, maintain, and integrate custom modules.
 
-## 🔹 Key Projects
+### Odoo Technical Trainer
+**NX Academy – NerithonX Technologies** | September – October 2026
 
-### 🏡 Membership Management System
+- Delivered an Odoo 19 Technical Fundamentals Training Program.
+- Taught Odoo architecture, custom modules, Python models, ORM, XML views, and security.
+- Guided learners through practical exercises and development tasks.
+- Introduced Git, GitHub, debugging, and deployment fundamentals.
 
-A complete business application built on Odoo featuring:
+### Odoo Technical Intern
+**NerithonX Technologies (Pvt.) Ltd.** | April – June 2025
 
-* Online application management
-* User portal system
-* Payment verification workflows
-* Approval and correction processes
-* Business workflow automation
-* Role-based access control
-* Administrative management tools
+- Gained practical experience with the Odoo framework and Python.
+- Worked on module customization, ORM, XML views, and business workflows.
+- Developed an understanding of ERP customization and technical problem-solving.
 
----
+### Full-Stack Web Development Intern
+**Abasyn Incubation Center – Abasyn University** | September 2024 – February 2025
 
-### 🌐 Housing Society Website Framework
-
-Custom Odoo website ecosystem featuring:
-
-* Reusable website themes
-* Drag-and-drop website snippets
-* Responsive frontend components
-* Modern UI/UX implementation
-* Website Builder integration
-* Dynamic content management
-
----
-
-### 🚀 EverMart – MERN E-Commerce Application
-
-🛒 **Live Demo:** https://sangardev.github.io/EverMart/
-
-**Built with:**
-
-* React
-* Redux Toolkit
-* Tailwind CSS
-* Stripe Checkout (Test Mode)
-* Node.js
-* Express.js
-* MongoDB
-
-**Features:**
-
-* Authentication & Authorization
-* Product Management
-* Shopping Cart
-* Order Processing
-* Admin Dashboard
-* Responsive User Interface
+- Developed EverMart, a MERN-stack e-commerce application.
+- Built REST APIs, authentication, and administrative functionality.
+- Worked with React, Redux Toolkit, Node.js, Express.js, and MongoDB.
+- Implemented product management, shopping cart, and order-related features.
 
 ---
 
-## 🔹 Technical Skills
+## Selected Projects
 
-### 🖥 Backend & Systems
+### NX Web Dynamic Report Builder — Odoo 19
+**Independent Developer | Commercial Odoo Application**
 
-* Python
-* Odoo Framework
-* PostgreSQL
-* REST APIs
-* Business Process Automation
-* ERP Development
-* Security & Access Control
-* System Design
+A no-code reporting solution that allows users to design and generate dynamic reports.
 
-### 🎨 Frontend
+- Drag-and-drop report design.
+- Dynamic tables and live previews.
+- Customizable report branding.
+- Automated multi-page PDF generation.
+- Python, JavaScript, XML, QWeb, and wkhtmltopdf.
 
-* JavaScript (ES6+)
-* React.js
-* HTML5
-* CSS3
-* SCSS
-* Tailwind CSS
-* Responsive Design
+### NX Academy — LMS & Website | Odoo 19
+**Technical Team Lead & Developer Contributor**
 
-### 🛠 Tools & Environment
+- Contributed to LMS architecture and development.
+- Developed website components and reusable snippets.
+- Worked on custom themes and frontend interactions.
+- Contributed to CRM-integrated inquiry workflows.
+- Python, PostgreSQL, JavaScript, OWL, XML, QWeb, and SCSS.
 
-* Git & GitHub
-* Linux / Ubuntu
-* PyCharm
-* VS Code
-* PostgreSQL
-* GitHub Pages
-* Remote Development
-* Development Environment Setup
+### NX ClinicOS — Healthcare Management System | Odoo 19
+**Technical Team Lead & Software Contributor**
 
----
+- Contributed to modular system architecture and technical planning.
+- Developed the clinical dashboard.
+- Worked on UI/UX, module integration, and code reviews.
+- Python, PostgreSQL, JavaScript, OWL, and XML.
 
-## 🔹 Certifications
+### NX Hostel SaaS — Multi-Tenant Platform | Odoo 19
+**Technical Team Lead & System Architect**
 
-* Crash Course on Python – Google
-* Programming in Python – Meta
-* Full-Stack Web Development (MERN) – Meta
-* Project Management – Google
-* Web Development Internship Certificate – Abasyn University
-* Introduction to Cybersecurity – Cisco Networking Academy
-* Foundations of Cybersecurity – Google
+- Contributed to the multi-tenant platform architecture.
+- Planned modular repository and addon structures.
+- Defined platform and tenant addon boundaries.
+- Coordinated technical development and UI/UX work.
 
----
+### NX School Management System | Odoo 18
+**Odoo Developer & Project Contributor**
 
-## 📈 Current Focus
+- Developed custom modules and dashboards.
+- Worked on automated demo data loading and business workflows.
+- Contributed to debugging, testing, and technical troubleshooting.
 
-I am continuously strengthening my expertise in:
+### Membership Management System | Odoo
+- Online membership application forms.
+- Portal-based application tracking.
+- Administrative review and correction workflows.
+- Payment verification and CRM integration.
+- Role-based access control.
 
-* Advanced Python System Architecture
-* Scalable ERP Development
-* Business Workflow Automation
-* Website & Portal Engineering
-* Backend Performance Optimization
-* Clean, Maintainable Software Design
+### Housing Society Website Framework | Odoo
+- Reusable website themes and snippets.
+- Responsive website components.
+- Configurable content sections.
+- Odoo Website Builder integration.
 
----
+### EverMart — MERN E-Commerce Application
+**Full-Stack Development Project**
 
-## 💡 Open To
+[View Live Demo](https://sangardev.github.io/EverMart/)
 
-Part-time and contract-based remote opportunities involving:
-
-* Odoo Development
-* Python Backend Engineering
-* ERP Implementation
-* Workflow Automation
-* Website & Portal Development
-* Business Application Development
-* Database Optimization
+- Authentication and authorization.
+- Product management and shopping cart.
+- Order processing and admin dashboard.
+- Responsive React interface.
+- React, Redux Toolkit, Tailwind CSS, Node.js, Express.js, and MongoDB.
 
 ---
 
-### 📫 Contact
+## 🛠️ Technical Skills
 
+| Area | Technologies |
+|---|---|
+| Backend | Python, Odoo Framework, Node.js, Express.js |
+| ERP | Odoo ORM, Custom Modules, Business Workflows, Security |
+| Database | PostgreSQL, MongoDB |
+| Frontend | JavaScript, React.js, OWL, HTML5, CSS3, SCSS |
+| Reporting | QWeb, PDF Reports, wkhtmltopdf |
+| Tools | Git, GitHub, PyCharm, VS Code |
+| Environment | Linux, Ubuntu, Docker |
 
-**GitHub:** https://github.com/SangarDev
+---
 
-**LinkedIn:** www.linkedin.com/in/sangar-tech
+## Certifications & Recognition
 
-**Email:** [sangarincs1@gmail.com](mailto:sangarincs1@gmail.com)
+- Odoo Functional Certification
+- Meta — Programming in Python
+- Meta — Full-Stack Developer
+- Meta — Introduction to Back-End Development
+- Meta — Introduction to Front-End Development
+- Google — IT Automation with Python
+- Google — Foundations of Project Management
+- Google — Foundations of Cybersecurity
+- Cisco Networking Academy — Introduction to Cybersecurity
+- Abasyn University — Web Development Internship Certificate
 
+**Recognition:** Odoo Community Hero
+
+---
+
+## Current Focus
+
+I am continuously improving my skills in:
+
+- Advanced Odoo development and architecture.
+- Scalable ERP and business application development.
+- Python backend engineering.
+- Odoo website and portal development.
+- Performance, maintainability, and clean code.
+- Technical leadership and developer mentoring.
+
+---
+
+## Open To
+
+Part-time, contract-based, and remote opportunities involving:
+
+- Odoo ERP Development
+- Python Backend Development
+- ERP Customization and Implementation
+- Business Workflow Automation
+- Odoo Website and Portal Development
+- Custom Business Applications
+
+---
+
+## Connect With Me
+
+- **GitHub:** [SangarDev](https://github.com/SangarDev)
+- **LinkedIn:** [Sangar](https://www.linkedin.com/in/sangar-tech)
+- **Email:** [sangarincs1@gmail.com](mailto:sangarincs1@gmail.com)
+
+---
+
+*I enjoy solving technical problems, building practical ERP solutions, and helping my team deliver quality work.*
